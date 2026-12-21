@@ -211,8 +211,8 @@ window.KOAS_DATA = {
         kr: "Ryoya Arimoto"
       },
       affiliation: {
-        en: "Japan",
-        kr: "Japan (일본)"
+        en: "Polytechnic University of Japan",
+        kr: "Polytechnic University of Japan (일본)"
       },
       role: {
         en: "Invited Speaker",
