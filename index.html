@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KOAS Winter Meeting 2027 (Korea Operator Algebras Seminar – Winter Meeting), January 12–13, 2027 at Sapphire Room, Sono Calm Goyang, South Korea." />
+  <title>KOAS Winter Meeting 2027 | Korea Operator Algebras Seminar</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c2340'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='16' fill='%23ffffff'%3EC*%3C/text%3E%3C/svg%3E" />
+
+  <!-- Scholarly Typography (with clean system font fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- MathJax v3 Configuration (must precede script load) -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+        processEscapes: true,
+        processEnvironments: true
+      },
+      options: {
+        skipHtmlTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+      },
+      startup: {
+        typeset: false,
+        ready: function () {
+          window.MathJax.startup.defaultReady();
+          var main = document.getElementById("main-content");
+          if (main && main.childElementCount > 0) {
+            window.MathJax.typesetPromise([main]);
+          }
+        }
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="#top" aria-label="KOAS Winter Meeting 2027 Home">
+        <span class="brand-mark" aria-hidden="true">C*</span>
+        <span id="brand-text">KOAS 2027</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links"></ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language selection">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="kr" aria-pressed="false">KR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-card">
+        <p class="hero-eyebrow" id="hero-eyebrow"></p>
+        <h1 class="hero-title" id="hero-title"></h1>
+        <p class="hero-subtitle" id="hero-subtitle"></p>
+
+        <div class="hero-meta-grid">
+          <div class="hero-meta-item">
+            <span class="hero-meta-label" id="hero-date-label"></span>
+            <span class="hero-meta-value" id="hero-date-value"></span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label" id="hero-venue-label"></span>
+            <span class="hero-meta-value" id="hero-venue-name"></span>
+            <span class="hero-meta-sub" id="hero-venue-address"></span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule" id="hero-cta-schedule"></a>
+          <a class="btn btn-secondary" href="#speakers" id="hero-cta-speakers"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Overview -->
+    <section class="section" id="overview" aria-labelledby="overview-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="overview-eyebrow"></p>
+          <h2 class="section-heading" id="overview-heading"></h2>
+        </div>
+        <div class="card overview-card">
+          <div class="overview-text" id="overview-paragraphs"></div>
+          <div class="overview-highlights" id="overview-highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Confirmed Speakers -->
+    <section class="section" id="speakers" aria-labelledby="speakers-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="speakers-eyebrow"></p>
+          <h2 class="section-heading" id="speakers-heading"></h2>
+          <p class="section-note" id="speakers-note"></p>
+        </div>
+        <div class="speakers-grid" id="speakers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="section" id="schedule" aria-labelledby="schedule-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="schedule-eyebrow"></p>
+          <h2 class="section-heading" id="schedule-heading"></h2>
+          <p class="section-note" id="schedule-note"></p>
+        </div>
+        <div class="schedule-tabs" id="schedule-tabs" role="tablist" aria-label="Conference schedule by day"></div>
+        <div id="schedule-panels"></div>
+      </div>
+    </section>
+
+    <!-- Venue & Local Info -->
+    <section class="section" id="venue" aria-labelledby="venue-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="venue-eyebrow"></p>
+          <h2 class="section-heading" id="venue-heading"></h2>
+        </div>
+        <div class="venue-grid" id="venue-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact & Organizers -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="contact-eyebrow"></p>
+          <h2 class="section-heading" id="contact-heading"></h2>
+        </div>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-line1"></p>
+      <p id="footer-line2"></p>
+    </div>
+  </footer>
+
+  <!-- Content Data -->
+  <script src="data.js"></script>
+
+  <!-- Page Renderer & Interactive Controls -->
+  <script>
+    (function () {
+      "use strict";
+
+      const DATA = window.KOAS_DATA;
+      if (!DATA) return;
+
+      const state = {
+        lang: "en", // Default: EN
+        activeDayId: DATA.schedule[0]?.id || "day1",
+        openAbstracts: new Set()
+      };
+
+      const t = (obj) => {
+        if (obj == null) return "";
+        if (typeof obj === "string") return obj;
+        return obj[state.lang] ?? obj.en ?? "";
+      };
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      /**
+       * Safely invoke MathJax v3 typesetPromise on updated DOM elements (serialized).
+       */
+      let mathQueue = Promise.resolve();
+      function typesetMath(elements) {
+        const mj = window.MathJax;
+        if (!mj || typeof mj.typesetPromise !== "function") return;
+
+        const targets = Array.isArray(elements) && elements.length ? elements : undefined;
+        mathQueue = mathQueue
+          .then(() => (mj.startup && mj.startup.promise ? mj.startup.promise : undefined))
+          .then(() => {
+            if (typeof mj.typesetClear === "function" && targets) {
+              mj.typesetClear(targets);
+            }
+            return mj.typesetPromise(targets);
+          })
+          .catch((err) => {
+            console.warn("MathJax typesetPromise error:", err);
+          });
+      }
+
+      function findSpeakerById(id) {
+        if (!id) return null;
+        return DATA.speakers.find((sp) => sp.id === id) || null;
+      }
+
+      function renderNavigation() {
+        document.documentElement.lang = state.lang === "kr" ? "ko" : "en";
+        document.title = t(DATA.meta.siteTitle);
+        document.getElementById("skip-link").textContent = t(DATA.ui.skipToContent);
+        document.getElementById("brand-text").textContent = DATA.meta.shortBrand;
+
+        const navOrder = [
+          { href: "#overview", key: "overview" },
+          { href: "#speakers", key: "speakers" },
+          { href: "#schedule", key: "schedule" },
+          { href: "#venue", key: "venue" },
+          { href: "#contact", key: "contact" }
+        ];
+
+        const navEl = document.getElementById("nav-links");
+        navEl.innerHTML = navOrder
+          .map((item) => `<li><a href="${item.href}">${escapeHtml(t(DATA.ui.nav[item.key]))}</a></li>`)
+          .join("");
+
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.lang === state.lang));
+        });
+      }
+
+      function renderHero() {
+        document.getElementById("hero-eyebrow").textContent = t(DATA.meta.eyebrow);
+        document.getElementById("hero-title").textContent = t(DATA.meta.title);
+        document.getElementById("hero-subtitle").textContent = t(DATA.meta.subtitle);
+        document.getElementById("hero-date-label").textContent = t(DATA.ui.hero.dateLabel);
+        document.getElementById("hero-date-value").textContent = t(DATA.meta.dates);
+        document.getElementById("hero-venue-label").textContent = t(DATA.ui.hero.venueLabel);
+        document.getElementById("hero-venue-name").textContent = t(DATA.meta.venueName);
+        document.getElementById("hero-venue-address").textContent = t(DATA.meta.venueAddress);
+        document.getElementById("hero-cta-schedule").textContent = t(DATA.ui.hero.viewSchedule);
+        document.getElementById("hero-cta-speakers").textContent = t(DATA.ui.hero.viewSpeakers);
+      }
+
+      function renderOverview() {
+        document.getElementById("overview-eyebrow").textContent = t(DATA.ui.sections.overview.eyebrow);
+        document.getElementById("overview-heading").textContent = t(DATA.ui.sections.overview.heading);
+
+        const paragraphs = DATA.overview.paragraphs[state.lang] || DATA.overview.paragraphs.en;
+        document.getElementById("overview-paragraphs").innerHTML = paragraphs
+          .map((p) => `<p>${p}</p>`)
+          .join("");
+
+        document.getElementById("overview-highlights").innerHTML = DATA.overview.highlights
+          .map(
+            (item) => `
+              <div class="highlight-item">
+                <span class="highlight-label">${escapeHtml(t(item.label))}</span>
+                <span class="highlight-value">${escapeHtml(t(item.value))}</span>
+              </div>
+            `
+          )
+          .join("");
+      }
+
+      function renderSpeakers() {
+        const ui = DATA.ui.sections.speakers;
+        document.getElementById("speakers-eyebrow").textContent = t(ui.eyebrow);
+        document.getElementById("speakers-heading").textContent = t(ui.heading);
+        document.getElementById("speakers-note").textContent = t(ui.note);
+
+        const grid = document.getElementById("speakers-grid");
+        grid.innerHTML = DATA.speakers
+          .map((sp) => {
+            const isOpen = state.openAbstracts.has(sp.id);
+            const panelId = `abstract-panel-${sp.id}`;
+            const badgeHtml = sp.role
+              ? `<span class="speaker-badge">${escapeHtml(t(sp.role))}</span>`
+              : "";
+            const btnLabel = isOpen ? t(ui.toggleHide) : t(ui.toggleShow);
+
+            return `
+              <article class="speaker-card${sp.isInvited ? " is-invited" : ""}" data-speaker-id="${escapeHtml(sp.id)}">
+                <div class="speaker-top">
+                  <h3 class="speaker-name">${escapeHtml(t(sp.name))}</h3>
+                  ${badgeHtml}
+                </div>
+                <p class="speaker-affiliation">${escapeHtml(t(sp.affiliation))}</p>
+                <p class="speaker-duration"><strong>${escapeHtml(t(ui.durationLabel))}:</strong> ${escapeHtml(t(sp.duration))}</p>
+
+                <button
+                  type="button"
+                  class="abstract-toggle"
+                  aria-expanded="${isOpen ? "true" : "false"}"
+                  aria-controls="${panelId}"
+                  data-toggle-speaker="${escapeHtml(sp.id)}"
+                >
+                  <span class="toggle-text">${escapeHtml(btnLabel)}</span>
+                  <span class="chevron" aria-hidden="true">&#9662;</span>
+                </button>
+
+                <div class="abstract-panel" id="${panelId}"${isOpen ? "" : " hidden"}>
+                  <p class="abstract-field-label">${escapeHtml(t(ui.titleLabel))}</p>
+                  <p class="abstract-title">${escapeHtml(t(sp.title))}</p>
+                  <p class="abstract-field-label">${escapeHtml(t(ui.abstractLabel))}</p>
+                  <div class="abstract-body">${escapeHtml(t(sp.abstract))}</div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      function renderSchedule() {
+        const ui = DATA.ui.sections.schedule;
+        document.getElementById("schedule-eyebrow").textContent = t(ui.eyebrow);
+        document.getElementById("schedule-heading").textContent = t(ui.heading);
+        document.getElementById("schedule-note").textContent = t(ui.note);
+
+        const tabsEl = document.getElementById("schedule-tabs");
+        const panelsEl = document.getElementById("schedule-panels");
+
+        tabsEl.innerHTML = DATA.schedule
+          .map((day) => {
+            const active = day.id === state.activeDayId;
+            return `
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                id="tab-${day.id}"
+                aria-selected="${active ? "true" : "false"}"
+                aria-controls="panel-${day.id}"
+                tabindex="${active ? "0" : "-1"}"
+                data-day-id="${day.id}"
+              >
+                <span class="tab-title">${escapeHtml(t(day.tabLabel))}</span>
+                <span class="tab-date">${escapeHtml(t(day.dateLabel))}</span>
+              </button>
+            `;
+          })
+          .join("");
+
+        panelsEl.innerHTML = DATA.schedule
+          .map((day) => {
+            const active = day.id === state.activeDayId;
+            const rowsHtml = day.items
+              .map((item) => {
+                const linkedSpeaker = findSpeakerById(item.speakerId);
+                const speakerName = linkedSpeaker
+                  ? t(linkedSpeaker.name)
+                  : item.speaker
+                  ? t(item.speaker)
+                  : "";
+                const talkTitle =
+                  (item.talkTitle && t(item.talkTitle)) ||
+                  (linkedSpeaker && t(linkedSpeaker.title) !== "TBA" && t(linkedSpeaker.title) !== "TBA (추후 공지)"
+                    ? t(linkedSpeaker.title)
+                    : "");
+
+                const isTba = speakerName.toUpperCase() === "TBA";
+                const speakerHtml = speakerName
+                  ? `<div class="schedule-speaker${isTba ? " is-tba" : ""}">${escapeHtml(speakerName)}</div>`
+                  : `<div class="schedule-speaker" aria-hidden="true"></div>`;
+
+                const subtitleHtml = talkTitle
+                  ? `<span class="schedule-talk-subtitle">${escapeHtml(talkTitle)}</span>`
+                  : "";
+
+                return `
+                  <li class="schedule-row type-${escapeHtml(item.type)}">
+                    <div class="schedule-time">${escapeHtml(item.time)}</div>
+                    <div class="schedule-title">${escapeHtml(t(item.title))}${subtitleHtml}</div>
+                    ${speakerHtml}
+                  </li>
+                `;
+              })
+              .join("");
+
+            return `
+              <div
+                class="schedule-panel card schedule-table-wrap"
+                role="tabpanel"
+                id="panel-${day.id}"
+                aria-labelledby="tab-${day.id}"
+                ${active ? "" : "hidden"}
+              >
+                <ol class="schedule-list">${rowsHtml}</ol>
+              </div>
+            `;
+          })
+          .join("");
+      }
+
+      function renderVenue() {
+        const ui = DATA.ui.sections.venue;
+        const v = DATA.venueInfo;
+        document.getElementById("venue-eyebrow").textContent = t(ui.eyebrow);
+        document.getElementById("venue-heading").textContent = t(ui.heading);
+
+        const accessItemsHtml = v.access.items
+          .map(
+            (item) => `
+              <li class="access-item">
+                <strong>${escapeHtml(t(item.label))}</strong>
+                <span>${escapeHtml(t(item.detail))}</span>
+              </li>
+            `
+          )
+          .join("");
+
+        document.getElementById("venue-grid").innerHTML = `
+          <div class="card venue-card full-width">
+            <h3>${escapeHtml(t(DATA.meta.venueName))}</h3>
+            <p class="venue-address-line">${escapeHtml(t(DATA.meta.venueAddress))}</p>
+            <div class="map-links">
+              <a class="map-link" href="${escapeHtml(DATA.meta.googleMapsUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t(ui.googleMaps))} &#8599;</a>
+              <a class="map-link" href="${escapeHtml(DATA.meta.naverMapsUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t(ui.naverMaps))} &#8599;</a>
+            </div>
+          </div>
+
+          <div class="card venue-card equipment-notice full-width" role="note" aria-label="${escapeHtml(t(v.equipmentNotice.badge))}">
+            <span class="notice-badge">${escapeHtml(t(v.equipmentNotice.badge))}</span>
+            <h3>${escapeHtml(t(v.equipmentNotice.heading))}</h3>
+            <p>${escapeHtml(t(v.equipmentNotice.body))}</p>
+          </div>
+
+          <div class="card venue-card">
+            <h3>${escapeHtml(t(v.access.heading))}</h3>
+            <ul class="access-list">${accessItemsHtml}</ul>
+          </div>
+
+          <div class="card venue-card">
+            <h3>${escapeHtml(t(v.surroundings.heading))}</h3>
+            <p class="surroundings-text">${escapeHtml(t(v.surroundings.body))}</p>
+          </div>
+        `;
+      }
+
+      function renderContact() {
+        const ui = DATA.ui.sections.contact;
+        const c = DATA.contact;
+        document.getElementById("contact-eyebrow").textContent = t(ui.eyebrow);
+        document.getElementById("contact-heading").textContent = t(ui.heading);
+
+        const orgListHtml = c.organizers
+          .map(
+            (org) => `
+              <li>
+                <div class="organizer-name">${escapeHtml(t(org.name))}</div>
+                <div class="organizer-affil">${escapeHtml(t(org.affiliation))}</div>
+              </li>
+            `
+          )
+          .join("");
+
+        const isEmailAddress = c.email && c.email.includes("@");
+        const emailHtml = isEmailAddress
+          ? `<a href="mailto:${escapeHtml(c.email)}">${escapeHtml(c.email)}</a>`
+          : escapeHtml(c.email);
+
+        document.getElementById("contact-grid").innerHTML = `
+          <div class="card contact-card">
+            <h3>${escapeHtml(t(c.organizersHeading))}</h3>
+            <ul class="organizer-list">${orgListHtml}</ul>
+          </div>
+          <div class="card contact-card">
+            <h3>${escapeHtml(t(c.inquiryHeading))}</h3>
+            <p class="contact-email">${emailHtml}</p>
+            <p class="contact-note">${escapeHtml(t(c.emailNote))}</p>
+          </div>
+          <div class="card contact-card">
+            <h3>${escapeHtml(t(c.supportHeading))}</h3>
+            <p class="contact-email">${escapeHtml(t(c.support))}</p>
+          </div>
+        `;
+      }
+
+      function renderFooter() {
+        document.getElementById("footer-line1").textContent = t(DATA.ui.footer.line1);
+        document.getElementById("footer-line2").textContent = t(DATA.ui.footer.line2);
+      }
+
+      function renderAll() {
+        renderNavigation();
+        renderHero();
+        renderOverview();
+        renderSpeakers();
+        renderSchedule();
+        renderVenue();
+        renderContact();
+        renderFooter();
+        typesetMath([document.getElementById("main-content")]);
+      }
+
+      /* Event Delegation: Language Toggle */
+      document.querySelector(".lang-switch").addEventListener("click", (event) => {
+        const btn = event.target.closest(".lang-btn");
+        if (!btn) return;
+        const nextLang = btn.dataset.lang;
+        if (nextLang && nextLang !== state.lang) {
+          state.lang = nextLang;
+          renderAll();
+        }
+      });
+
+      /* Event Delegation: Speaker Abstract Toggle */
+      document.getElementById("speakers-grid").addEventListener("click", (event) => {
+        const btn = event.target.closest(".abstract-toggle");
+        if (!btn) return;
+        const speakerId = btn.dataset.toggleSpeaker;
+        const panel = document.getElementById(`abstract-panel-${speakerId}`);
+        if (!panel) return;
+
+        const ui = DATA.ui.sections.speakers;
+        const willOpen = !state.openAbstracts.has(speakerId);
+
+        if (willOpen) {
+          state.openAbstracts.add(speakerId);
+          panel.hidden = false;
+          btn.setAttribute("aria-expanded", "true");
+          btn.querySelector(".toggle-text").textContent = t(ui.toggleHide);
+          typesetMath([panel]);
+        } else {
+          state.openAbstracts.delete(speakerId);
+          panel.hidden = true;
+          btn.setAttribute("aria-expanded", "false");
+          btn.querySelector(".toggle-text").textContent = t(ui.toggleShow);
+        }
+      });
+
+      /* Event Delegation: Schedule Day Tabs (Click + Keyboard Arrows) */
+      const tabsContainer = document.getElementById("schedule-tabs");
+
+      function selectDay(dayId, moveFocus) {
+        if (!dayId || dayId === state.activeDayId) return;
+        state.activeDayId = dayId;
+        renderSchedule();
+        const activePanel = document.getElementById(`panel-${dayId}`);
+        if (activePanel) {
+          typesetMath([activePanel]);
+        }
+        if (moveFocus) {
+          const activeTab = document.getElementById(`tab-${dayId}`);
+          if (activeTab) activeTab.focus();
+        }
+      }
+
+      tabsContainer.addEventListener("click", (event) => {
+        const tab = event.target.closest(".tab-btn");
+        if (!tab) return;
+        selectDay(tab.dataset.dayId, false);
+      });
+
+      tabsContainer.addEventListener("keydown", (event) => {
+        if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+        const ids = DATA.schedule.map((d) => d.id);
+        const currentIdx = ids.indexOf(state.activeDayId);
+        if (currentIdx === -1) return;
+        const offset = event.key === "ArrowRight" ? 1 : -1;
+        const nextIdx = (currentIdx + offset + ids.length) % ids.length;
+        event.preventDefault();
+        selectDay(ids[nextIdx], true);
+      });
+
+      // Initial render
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
