@@ -607,17 +607,19 @@ window.KOAS_DATA = {
     organizersHeading: { en: "Organizers", kr: "조직위원 (주최)" },
     organizers: [
       {
-        name: { en: "TBA", kr: "TBA (추후 기입)" },
+        name: { en: "Hyun Ho Lee", kr: "이현호 (Hyun Ho Lee)" },
         affiliation: {
-          en: "Organizing committee details will be updated soon.",
-          kr: "조직위원 명단은 추후 업데이트될 예정입니다."
+          en: "University of Ulsan",
+          kr: "울산대학교"
+        }
+      },
+      {
+        name: { en: "Sang Gyun Youn", kr: "윤상균 (Sang Gyun Youn)" },
+        affiliation: {
+          en: "Seoul National University",
+          kr: "서울대학교"
         }
       }
-      // Example:
-      // {
-      //   name: { en: "Hyun Ho Lee (이현호)", kr: "이현호 (Hyun Ho Lee)" },
-      //   affiliation: { en: "University of Ulsan", kr: "울산대학교" }
-      // }
     ],
     inquiryHeading: { en: "Inquiries", kr: "문의처" },
     email: "TBA", // e.g., "koas2027@example.ac.kr"
