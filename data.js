@@ -627,10 +627,10 @@ window.KOAS_DATA = {
       en: "Contact email and registration inquiries will be posted here shortly.",
       kr: "문의용 이메일 및 세부 안내 연락처가 추후 게시될 예정입니다."
     },
-    supportHeading: { en: "Host / Support", kr: "주관 및 후원" },
+    supportHeading: { en: "Support", kr: "후원" },
     support: {
-      en: "TBA",
-      kr: "TBA (추후 기입)"
+      en: "This meeting is supported by the National Research Foundation of Korea (NRF) grant funded by the Korean government (MSIT) (NRF-RS-2025-00557662).",
+      kr: "본 학술행사는 과학기술정보통신부(MSIT)의 재원으로 한국연구재단(NRF)의 지원을 받아 개최됩니다 (NRF-RS-2025-00557662)."
     }
   }
 };
