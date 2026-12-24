@@ -76,8 +76,8 @@ window.KOAS_DATA = {
       kr: "한국 작용소 대수 겨울 세미나"
     },
     dates: {
-      en: "Tuesday, January 12, 2027 (13:00) – Wednesday, January 13, 2027 (18:30)",
-      kr: "2027년 1월 12일(화) 13:00 – 1월 13일(수) 18:30"
+      en: "Tuesday, January 12, 2027 (13:00) – Wednesday, January 13, 2027 (18:00)",
+      kr: "2027년 1월 12일(화) 13:00 – 1월 13일(수) 18:00"
     },
     datesShort: {
       en: "Jan 12–13, 2027",
@@ -189,8 +189,8 @@ window.KOAS_DATA = {
       {
         label: { en: "Sessions", kr: "발표 구성" },
         value: {
-          en: "13 Lecture Sessions + Open Discussions",
-          kr: "13개 발표 세션 + 자유 토론"
+          en: "11 Lecture Sessions (7 Speakers) + Discussions",
+          kr: "11개 발표 세션 (연사 7명) + 자유 토론"
         }
       },
       {
@@ -243,8 +243,8 @@ window.KOAS_DATA = {
       role: null,
       isInvited: false,
       duration: {
-        en: "TBA",
-        kr: "TBA"
+        en: "90 min (2 sessions)",
+        kr: "90분 (2개 세션)"
       },
       title: {
         en: "TBA",
@@ -293,8 +293,8 @@ window.KOAS_DATA = {
       role: null,
       isInvited: false,
       duration: {
-        en: "TBA",
-        kr: "TBA"
+        en: "90 min (2 sessions)",
+        kr: "90분 (2개 세션)"
       },
       title: {
         en: "TBA",
@@ -318,8 +318,8 @@ window.KOAS_DATA = {
       role: null,
       isInvited: false,
       duration: {
-        en: "TBA",
-        kr: "TBA"
+        en: "50 min",
+        kr: "50분"
       },
       title: {
         en: "TBA",
@@ -343,8 +343,8 @@ window.KOAS_DATA = {
       role: null,
       isInvited: false,
       duration: {
-        en: "TBA",
-        kr: "TBA"
+        en: "50 min",
+        kr: "50분"
       },
       title: {
         en: "TBA",
@@ -368,8 +368,8 @@ window.KOAS_DATA = {
       role: null,
       isInvited: false,
       duration: {
-        en: "TBA",
-        kr: "TBA"
+        en: "50 min",
+        kr: "50분"
       },
       title: {
         en: "TBA",
@@ -401,53 +401,66 @@ window.KOAS_DATA = {
           speaker: null
         },
         {
-          time: "13:10–13:50",
+          time: "13:10–13:55",
           type: "session",
           title: { en: "Session 1", kr: "Session 1" },
           speakerId: null,
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "13:50–13:55",
+          time: "13:55–14:00",
           type: "break",
           title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
           speaker: null
         },
         {
-          time: "13:55–14:35",
+          time: "14:00–14:45",
           type: "session",
           title: { en: "Session 2", kr: "Session 2" },
           speakerId: null,
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "14:35–14:55",
+          time: "14:45–15:05",
           type: "coffee",
           title: { en: "Coffee break", kr: "커피 브레이크 (Coffee break)" },
           speaker: null
         },
         {
-          time: "14:55–15:35",
+          time: "15:05–15:55",
           type: "session",
-          title: { en: "Session 3", kr: "Session 3" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
-        },
-        {
-          time: "15:35–15:40",
-          type: "break",
-          title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
+          title: { en: "Session 3 (50 min)", kr: "Session 3 (50분)" },
+          speakerId: "br-jang",
           speaker: null
         },
         {
-          time: "15:40–16:20",
+          time: "15:55–16:05",
+          type: "break",
+          title: { en: "Break", kr: "휴식 (Break)" },
+          speaker: null
+        },
+        {
+          time: "16:05–16:50",
           type: "session",
           title: { en: "Session 4", kr: "Session 4" },
           speakerId: null,
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "16:20–18:00",
+          time: "16:50–16:55",
+          type: "break",
+          title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
+          speaker: null
+        },
+        {
+          time: "16:55–17:40",
+          type: "session",
+          title: { en: "Session 5", kr: "Session 5" },
+          speakerId: null,
+          speaker: { en: "TBA", kr: "TBA" }
+        },
+        {
+          time: "17:40–18:00",
           type: "discussion",
           title: { en: "Free discussion", kr: "자유 토론 (Free discussion)" },
           speaker: null
@@ -466,50 +479,43 @@ window.KOAS_DATA = {
       dateLabel: { en: "Wed, Jan 13, 2027", kr: "2027년 1월 13일 (수)" },
       items: [
         {
-          time: "09:00–09:40",
-          type: "session",
-          title: { en: "Session 5", kr: "Session 5" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
-        },
-        {
-          time: "09:40–09:45",
-          type: "break",
-          title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
-          speaker: null
-        },
-        {
-          time: "09:45–10:25",
+          time: "09:00–09:45",
           type: "session",
           title: { en: "Session 6", kr: "Session 6" },
           speakerId: null,
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "10:25–10:45",
-          type: "coffee",
-          title: { en: "Coffee break", kr: "커피 브레이크 (Coffee break)" },
+          time: "09:45–09:50",
+          type: "break",
+          title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
           speaker: null
         },
         {
-          time: "10:45–11:25",
+          time: "09:50–10:35",
           type: "session",
           title: { en: "Session 7", kr: "Session 7" },
           speakerId: null,
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "11:25–11:30",
-          type: "break",
-          title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
+          time: "10:35–10:55",
+          type: "coffee",
+          title: { en: "Coffee break", kr: "커피 브레이크 (Coffee break)" },
           speaker: null
         },
         {
-          time: "11:30–12:10",
+          time: "10:55–11:45",
           type: "session",
-          title: { en: "Session 8", kr: "Session 8" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          title: { en: "Session 8 (50 min)", kr: "Session 8 (50분)" },
+          speakerId: "dh-kim",
+          speaker: null
+        },
+        {
+          time: "11:45–12:10",
+          type: "discussion",
+          title: { en: "Free discussion", kr: "자유 토론 (Free discussion)" },
+          speaker: null
         },
         {
           time: "12:10–14:10",
@@ -518,66 +524,40 @@ window.KOAS_DATA = {
           speaker: null
         },
         {
-          time: "14:10–14:50",
+          time: "14:10–14:55",
           type: "session",
           title: { en: "Session 9", kr: "Session 9" },
           speakerId: null,
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "14:50–14:55",
+          time: "14:55–15:00",
           type: "break",
           title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
           speaker: null
         },
         {
-          time: "14:55–15:35",
+          time: "15:00–15:45",
           type: "session",
           title: { en: "Session 10", kr: "Session 10" },
           speakerId: null,
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "15:35–15:55",
+          time: "15:45–16:05",
           type: "coffee",
           title: { en: "Coffee break", kr: "커피 브레이크 (Coffee break)" },
           speaker: null
         },
         {
-          time: "15:55–16:35",
+          time: "16:05–16:55",
           type: "session",
-          title: { en: "Session 11", kr: "Session 11" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
-        },
-        {
-          time: "16:35–16:40",
-          type: "break",
-          title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
+          title: { en: "Session 11 (50 min)", kr: "Session 11 (50분)" },
+          speakerId: "kh-kim",
           speaker: null
         },
         {
-          time: "16:40–17:20",
-          type: "session",
-          title: { en: "Session 12", kr: "Session 12" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
-        },
-        {
-          time: "17:20–17:30",
-          type: "break",
-          title: { en: "Break", kr: "휴식 (Break)" },
-          speaker: null
-        },
-        {
-          time: "17:30–18:10",
-          type: "session",
-          title: { en: "Session 13", kr: "Session 13" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
-        },
-        {
-          time: "18:10–18:30",
+          time: "16:55–18:00",
           type: "discussion",
           title: {
             en: "Discussion and closing",
