@@ -76,8 +76,8 @@ window.KOAS_DATA = {
       kr: "한국 작용소 대수 겨울 세미나"
     },
     dates: {
-      en: "Tuesday, January 12, 2027 (13:00) – Wednesday, January 13, 2027 (18:00)",
-      kr: "2027년 1월 12일(화) 13:00 – 1월 13일(수) 18:00"
+      en: "Tuesday, January 12, 2027 (13:00) – Wednesday, January 13, 2027 (18:30)",
+      kr: "2027년 1월 12일(화) 13:00 – 1월 13일(수) 18:30"
     },
     datesShort: {
       en: "Jan 12–13, 2027",
@@ -189,8 +189,8 @@ window.KOAS_DATA = {
       {
         label: { en: "Sessions", kr: "발표 구성" },
         value: {
-          en: "12 Lecture Sessions + Open Discussions",
-          kr: "12개 발표 세션 + 자유 토론"
+          en: "13 Lecture Sessions + Open Discussions",
+          kr: "13개 발표 세션 + 자유 토론"
         }
       },
       {
@@ -541,7 +541,20 @@ window.KOAS_DATA = {
           speaker: { en: "TBA", kr: "TBA" }
         },
         {
-          time: "17:20–18:00",
+          time: "17:20–17:30",
+          type: "break",
+          title: { en: "Break", kr: "휴식 (Break)" },
+          speaker: null
+        },
+        {
+          time: "17:30–18:10",
+          type: "session",
+          title: { en: "Session 13", kr: "Session 13" },
+          speakerId: null,
+          speaker: { en: "TBA", kr: "TBA" }
+        },
+        {
+          time: "18:10–18:30",
           type: "discussion",
           title: {
             en: "Discussion and closing",
