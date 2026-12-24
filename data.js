@@ -404,8 +404,8 @@ window.KOAS_DATA = {
           time: "13:10–13:55",
           type: "session",
           title: { en: "Session 1", kr: "Session 1" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "dinamarca-opazo",
+          speaker: null
         },
         {
           time: "13:55–14:00",
@@ -417,8 +417,8 @@ window.KOAS_DATA = {
           time: "14:00–14:45",
           type: "session",
           title: { en: "Session 2", kr: "Session 2" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "dinamarca-opazo",
+          speaker: null
         },
         {
           time: "14:45–15:05",
@@ -482,8 +482,8 @@ window.KOAS_DATA = {
           time: "09:00–09:45",
           type: "session",
           title: { en: "Session 6", kr: "Session 6" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "arimoto",
+          speaker: null
         },
         {
           time: "09:45–09:50",
@@ -495,8 +495,8 @@ window.KOAS_DATA = {
           time: "09:50–10:35",
           type: "session",
           title: { en: "Session 7", kr: "Session 7" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "arimoto",
+          speaker: null
         },
         {
           time: "10:35–10:55",
