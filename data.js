@@ -479,42 +479,36 @@ window.KOAS_DATA = {
       dateLabel: { en: "Wed, Jan 13, 2027", kr: "2027년 1월 13일 (수)" },
       items: [
         {
-          time: "09:00–09:45",
+          time: "09:30–10:15",
           type: "session",
           title: { en: "Session 6", kr: "Session 6" },
           speakerId: "arimoto",
           speaker: null
         },
         {
-          time: "09:45–09:50",
+          time: "10:15–10:20",
           type: "break",
           title: { en: "Short break", kr: "짧은 휴식 (Short break)" },
           speaker: null
         },
         {
-          time: "09:50–10:35",
+          time: "10:20–11:05",
           type: "session",
           title: { en: "Session 7", kr: "Session 7" },
           speakerId: "arimoto",
           speaker: null
         },
         {
-          time: "10:35–10:55",
+          time: "11:05–11:20",
           type: "coffee",
           title: { en: "Coffee break", kr: "커피 브레이크 (Coffee break)" },
           speaker: null
         },
         {
-          time: "10:55–11:45",
+          time: "11:20–12:10",
           type: "session",
           title: { en: "Session 8 (50 min)", kr: "Session 8 (50분)" },
           speakerId: "dh-kim",
-          speaker: null
-        },
-        {
-          time: "11:45–12:10",
-          type: "discussion",
-          title: { en: "Free discussion", kr: "자유 토론 (Free discussion)" },
           speaker: null
         },
         {
