@@ -233,6 +233,35 @@ window.KOAS_DATA = {
       }
     },
     {
+      // Notes: PhD 2023, Universidad de Santiago de Chile (Advisor: Andrés Navas); KIAS (Prof. Sang-hyun Kim's group)
+      id: "dinamarca-opazo",
+      name: {
+        en: "Leonardo Dinamarca Opazo",
+        kr: "Leonardo Dinamarca Opazo"
+      },
+      affiliation: {
+        en: "Korea Institute for Advanced Study (KIAS)",
+        kr: "고등과학원 (KIAS)"
+      },
+      role: {
+        en: "Invited Speaker",
+        kr: "초청 연사"
+      },
+      isInvited: true,
+      duration: {
+        en: "TBA",
+        kr: "TBA"
+      },
+      title: {
+        en: "TBA",
+        kr: "TBA (추후 공지)"
+      },
+      abstract: {
+        en: "TBA",
+        kr: "추후 공지 예정입니다."
+      }
+    },
+    {
       id: "xu",
       name: {
         en: "Zhendong Xu",
