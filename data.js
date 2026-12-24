@@ -214,11 +214,8 @@ window.KOAS_DATA = {
         en: "Polytechnic University of Japan",
         kr: "Polytechnic University of Japan (일본)"
       },
-      role: {
-        en: "Invited Speaker",
-        kr: "초청 연사"
-      },
-      isInvited: true,
+      role: null,
+      isInvited: false,
       duration: {
         en: "90 min (2 sessions)",
         kr: "90분 (2개 세션)"
@@ -243,11 +240,8 @@ window.KOAS_DATA = {
         en: "Korea Institute for Advanced Study (KIAS)",
         kr: "고등과학원 (KIAS)"
       },
-      role: {
-        en: "Invited Speaker",
-        kr: "초청 연사"
-      },
-      isInvited: true,
+      role: null,
+      isInvited: false,
       duration: {
         en: "TBA",
         kr: "TBA"
