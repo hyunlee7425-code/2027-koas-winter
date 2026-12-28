@@ -137,8 +137,8 @@ window.KOAS_DATA = {
         eyebrow: { en: "Timetable", kr: "세부 일정" },
         heading: { en: "Schedule", kr: "학술 일정" },
         note: {
-          en: "All times are in Korea Standard Time (KST, UTC+9). Speaker assignments for each session will be announced soon.",
-          kr: "모든 일정은 한국 표준시(KST) 기준입니다. 각 세션별 연사 배정은 추후 공지됩니다."
+          en: "All times are in Korea Standard Time (KST, UTC+9).",
+          kr: "모든 일정은 한국 표준시(KST) 기준입니다."
         },
         timeCol: { en: "Time", kr: "시간" },
         sessionCol: { en: "Session / Event", kr: "세션 / 행사" },
@@ -318,8 +318,8 @@ window.KOAS_DATA = {
       role: null,
       isInvited: false,
       duration: {
-        en: "50 min",
-        kr: "50분"
+        en: "45 min",
+        kr: "45분"
       },
       title: {
         en: "TBA",
@@ -443,8 +443,8 @@ window.KOAS_DATA = {
           time: "16:05–16:50",
           type: "session",
           title: { en: "Session 4", kr: "Session 4" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "arimoto",
+          speaker: null
         },
         {
           time: "16:50–16:55",
@@ -456,8 +456,8 @@ window.KOAS_DATA = {
           time: "16:55–17:40",
           type: "session",
           title: { en: "Session 5", kr: "Session 5" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "arimoto",
+          speaker: null
         },
         {
           time: "17:40–18:00",
@@ -482,7 +482,7 @@ window.KOAS_DATA = {
           time: "09:30–10:15",
           type: "session",
           title: { en: "Session 6", kr: "Session 6" },
-          speakerId: "arimoto",
+          speakerId: "matsuda",
           speaker: null
         },
         {
@@ -495,7 +495,7 @@ window.KOAS_DATA = {
           time: "10:20–11:05",
           type: "session",
           title: { en: "Session 7", kr: "Session 7" },
-          speakerId: "arimoto",
+          speakerId: "matsuda",
           speaker: null
         },
         {
@@ -521,8 +521,8 @@ window.KOAS_DATA = {
           time: "14:10–14:55",
           type: "session",
           title: { en: "Session 9", kr: "Session 9" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "xu",
+          speaker: null
         },
         {
           time: "14:55–15:00",
@@ -534,8 +534,8 @@ window.KOAS_DATA = {
           time: "15:00–15:45",
           type: "session",
           title: { en: "Session 10", kr: "Session 10" },
-          speakerId: null,
-          speaker: { en: "TBA", kr: "TBA" }
+          speakerId: "xu",
+          speaker: null
         },
         {
           time: "15:45–16:05",
@@ -544,14 +544,14 @@ window.KOAS_DATA = {
           speaker: null
         },
         {
-          time: "16:05–16:55",
+          time: "16:05–16:50",
           type: "session",
-          title: { en: "Session 11 (50 min)", kr: "Session 11 (50분)" },
+          title: { en: "Session 11 (45 min)", kr: "Session 11 (45분)" },
           speakerId: "kh-kim",
           speaker: null
         },
         {
-          time: "16:55–18:00",
+          time: "16:50–18:00",
           type: "discussion",
           title: {
             en: "Discussion and closing",
