@@ -221,12 +221,12 @@ window.KOAS_DATA = {
         kr: "90분 (2개 세션)"
       },
       title: {
-        en: "TBA",
-        kr: "TBA (추후 공지)"
+        en: "Operator algebras arising from the Thompson group $V$",
+        kr: "Operator algebras arising from the Thompson group $V$"
       },
       abstract: {
-        en: "TBA",
-        kr: "추후 공지 예정입니다."
+        en: "The Thompson group $V$ is one of the earliest examples of an infinite finitely presented simple group and has been studied from various perspectives. In this talk, I will first review the definitions and basic properties of the Thompson groups and their canonical actions. I will then present my work on operator algebras arising from the Thompson group $V$ and its canonical action. As time permits, I will discuss KMS states on the reduced crossed product, the non-fullness of the associated crossed product von Neumann algebra, and the selflessness of the reduced group $\\mathrm{C}^*$-algebra.",
+        kr: "The Thompson group $V$ is one of the earliest examples of an infinite finitely presented simple group and has been studied from various perspectives. In this talk, I will first review the definitions and basic properties of the Thompson groups and their canonical actions. I will then present my work on operator algebras arising from the Thompson group $V$ and its canonical action. As time permits, I will discuss KMS states on the reduced crossed product, the non-fullness of the associated crossed product von Neumann algebra, and the selflessness of the reduced group $\\mathrm{C}^*$-algebra."
       }
     },
     {
@@ -247,12 +247,12 @@ window.KOAS_DATA = {
         kr: "90분 (2개 세션)"
       },
       title: {
-        en: "TBA",
-        kr: "TBA (추후 공지)"
+        en: "Distortion in groups of generalized piecewise-linear transformations",
+        kr: "Distortion in groups of generalized piecewise-linear transformations"
       },
       abstract: {
-        en: "TBA",
-        kr: "추후 공지 예정입니다."
+        en: "The notion of distorted elements was introduced by Gromov in a Geometric Group Theory context. The study of this notion can be done using dynamical techniques. Briefly, we will describe basic properties and open questions. Then, we will state partial results on a question of Andres Navas: Given a compact manifold $M$, we wonder how the notion of distortion change when we consider the groups $\\mathrm{Diff}^r_+(M)$ and $\\mathrm{Diff}^s_+(M)$ where $s>r$.\n\nFor the second part, we consider a similar problem: for every natural number $n$, we consider the subgroup $R_n$ of $\\mathrm{Homeo}_+(I)$ made by the elements that are linear except for a subset whose Cantor-Bendixson rank is less than or equal to $n$. These groups of generalized piecewise-linear transformations yield an ascending chain of groups as we increase $n$. We study how the notion of distorted elements changes along this chain.",
+        kr: "The notion of distorted elements was introduced by Gromov in a Geometric Group Theory context. The study of this notion can be done using dynamical techniques. Briefly, we will describe basic properties and open questions. Then, we will state partial results on a question of Andres Navas: Given a compact manifold $M$, we wonder how the notion of distortion change when we consider the groups $\\mathrm{Diff}^r_+(M)$ and $\\mathrm{Diff}^s_+(M)$ where $s>r$.\n\nFor the second part, we consider a similar problem: for every natural number $n$, we consider the subgroup $R_n$ of $\\mathrm{Homeo}_+(I)$ made by the elements that are linear except for a subset whose Cantor-Bendixson rank is less than or equal to $n$. These groups of generalized piecewise-linear transformations yield an ascending chain of groups as we increase $n$. We study how the notion of distorted elements changes along this chain."
       }
     },
     {
@@ -272,12 +272,12 @@ window.KOAS_DATA = {
         kr: "90분 (배경 45분 + 주요 결과 45분)"
       },
       title: {
-        en: "TBA",
-        kr: "TBA (추후 공지)"
+        en: "Dimension-free estimates for general Riesz transforms.",
+        kr: "Dimension-free estimates for general Riesz transforms."
       },
       abstract: {
-        en: "TBA",
-        kr: "추후 공지 예정입니다."
+        en: "Dimension-free estimates for Riesz transforms constitute a classical problem in harmonic analysis. In the early 1970s, Gundy--Varopoulos and Stein independently established dimension-free $L_p$ estimates for the vector Riesz transform on Euclidean spaces. Meyer formulated the analogous problem in the general framework of Markov semigroups and obtained two-sided estimates for the Ornstein-Uhlenbeck semigroup on Gaussian spaces. Subsequently, Bakry revealed a close connection between Riesz transform estimates and curvature conditions. In the noncommutative setting, Junge and Mei established the lower Riesz transform estimate under the assumptions of nonnegative curvature and the existence of a Markov dilation. Many others have also made significant contributions to the development of this theory, including Duoandikoetxea--Rubio de Francia, Pisier, Lust-Picard, Junge-Mei-Parcet, etc....\n\nIn this talk, I will briefly review these developments and present our recent progress on symmetric quantum sub-Markov semigroups $T_t = e^{-tA}$ on general semifinite von Neumann algebras. We show that a natural gradient estimate implies the dimension-free two-sided Riesz transform inequalities \\[ \\| A^{1/2}x \\|_p \\approx_p \\max \\{ \\| \\Gamma(x, x)^{1/2} \\|_p, \\| \\Gamma(x^*, x^*)^{1/2} \\|_p \\}, \\quad 2 \\leq p < \\infty, \\] with constants depending only on $p$. In particular, the lower estimate holds without any curvature or Markov dilation assumption whenever the right-hand side is well defined and finite. \n\nThis talk is based on joint work with Hao Zhang.",
+        kr: "Dimension-free estimates for Riesz transforms constitute a classical problem in harmonic analysis. In the early 1970s, Gundy--Varopoulos and Stein independently established dimension-free $L_p$ estimates for the vector Riesz transform on Euclidean spaces. Meyer formulated the analogous problem in the general framework of Markov semigroups and obtained two-sided estimates for the Ornstein-Uhlenbeck semigroup on Gaussian spaces. Subsequently, Bakry revealed a close connection between Riesz transform estimates and curvature conditions. In the noncommutative setting, Junge and Mei established the lower Riesz transform estimate under the assumptions of nonnegative curvature and the existence of a Markov dilation. Many others have also made significant contributions to the development of this theory, including Duoandikoetxea--Rubio de Francia, Pisier, Lust-Picard, Junge-Mei-Parcet, etc....\n\nIn this talk, I will briefly review these developments and present our recent progress on symmetric quantum sub-Markov semigroups $T_t = e^{-tA}$ on general semifinite von Neumann algebras. We show that a natural gradient estimate implies the dimension-free two-sided Riesz transform inequalities \\[ \\| A^{1/2}x \\|_p \\approx_p \\max \\{ \\| \\Gamma(x, x)^{1/2} \\|_p, \\| \\Gamma(x^*, x^*)^{1/2} \\|_p \\}, \\quad 2 \\leq p < \\infty, \\] with constants depending only on $p$. In particular, the lower estimate holds without any curvature or Markov dilation assumption whenever the right-hand side is well defined and finite. \n\nThis talk is based on joint work with Hao Zhang."
       }
     },
     {
@@ -347,12 +347,12 @@ window.KOAS_DATA = {
         kr: "50분"
       },
       title: {
-        en: "TBA",
-        kr: "TBA (추후 공지)"
+        en: "Recent results on properties of $q$-Gaussian algebras",
+        kr: "Recent results on properties of $q$-Gaussian algebras"
       },
       abstract: {
-        en: "TBA",
-        kr: "추후 공지 예정입니다."
+        en: "The $q$-deformed CCR algebras are C* algebras defined by deforming the canonical commutation and anti-commutation relations. These algebras have a \"Fock representation\" on a twisted Fock space similar to the original CCR or CAR Fock space representation. From this representation, we can consider the C*-sub-algebra generated by the real parts of creation operators from a fixed real subspace. These algebras are known as $q$-Gaussian algebras, which are well studied and have many different generalizations, for example mixed $q$-Gaussian algebras, Yang-Baxter deformed algebras, or $q$-Araki Woods algebras. In this talk, I will give an overview of the definition of the $q$-Gaussian algebras and how they generalize to Yang-Baxter deformed algebras. Then I will discuss some recent developments in properties of these algebras and some isomorphism / non-isomorphism results.",
+        kr: "The $q$-deformed CCR algebras are C* algebras defined by deforming the canonical commutation and anti-commutation relations. These algebras have a \"Fock representation\" on a twisted Fock space similar to the original CCR or CAR Fock space representation. From this representation, we can consider the C*-sub-algebra generated by the real parts of creation operators from a fixed real subspace. These algebras are known as $q$-Gaussian algebras, which are well studied and have many different generalizations, for example mixed $q$-Gaussian algebras, Yang-Baxter deformed algebras, or $q$-Araki Woods algebras. In this talk, I will give an overview of the definition of the $q$-Gaussian algebras and how they generalize to Yang-Baxter deformed algebras. Then I will discuss some recent developments in properties of these algebras and some isomorphism / non-isomorphism results."
       }
     },
     {
@@ -372,12 +372,12 @@ window.KOAS_DATA = {
         kr: "50분"
       },
       title: {
-        en: "TBA",
-        kr: "TBA (추후 공지)"
+        en: "Characterizations of amenable $W^*$-dynamical systems via Furstenberg entropy",
+        kr: "Characterizations of amenable $W^*$-dynamical systems via Furstenberg entropy"
       },
       abstract: {
-        en: "TBA",
-        kr: "추후 공지 예정입니다."
+        en: "For countable discrete groups with the property rapid decay (RD), B. Anderson-Sackaney et al. characterize amenable actions on stationary spaces via Furstenberg entropy. In this talk, we will consider characterizations of amenable $W^*$-dynamical systems. To consider the appropriate Furstenberg entropy, we will first briefly introduce the noncommutative entropy theory introduced by Das and Peterson, which has been further developed by Zhou. We will then show that for countable groups with property RD, amenability of a $W^*$-dynamical system implies maximal Furstenberg entropy. Conversely, for general countable groups, we will show that maximal Furstenberg entropy implies amenability under a suitable assumption, in particular, when the state on the underlying von Neumann algebra is tracial. We will also provide a counterexample showing that, unlike in the classical case, this converse implication can fail without this additional assumption. Finally, we will briefly remark on the corresponding results for discrete quantum group actions. This talk is primarily based on joint work with Hun Hee Lee and Ebrahim Samei, along with related joint work with Benjamin Anderson-Sackaney.",
+        kr: "For countable discrete groups with the property rapid decay (RD), B. Anderson-Sackaney et al. characterize amenable actions on stationary spaces via Furstenberg entropy. In this talk, we will consider characterizations of amenable $W^*$-dynamical systems. To consider the appropriate Furstenberg entropy, we will first briefly introduce the noncommutative entropy theory introduced by Das and Peterson, which has been further developed by Zhou. We will then show that for countable groups with property RD, amenability of a $W^*$-dynamical system implies maximal Furstenberg entropy. Conversely, for general countable groups, we will show that maximal Furstenberg entropy implies amenability under a suitable assumption, in particular, when the state on the underlying von Neumann algebra is tracial. We will also provide a counterexample showing that, unlike in the classical case, this converse implication can fail without this additional assumption. Finally, we will briefly remark on the corresponding results for discrete quantum group actions. This talk is primarily based on joint work with Hun Hee Lee and Ebrahim Samei, along with related joint work with Benjamin Anderson-Sackaney."
       }
     }
   ],
